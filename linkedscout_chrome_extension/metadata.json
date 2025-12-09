@@ -1,0 +1,5 @@
+{
+  "name": "LinkedScout - Job Search Assistant",
+  "description": "A minimalistic job search tool designed as a Chrome Extension popup. It allows users to search for jobs with specific filters (Remote, Hybrid, Internship, etc.) using AI-powered search grounding.",
+  "requestFramePermissions": []
+}

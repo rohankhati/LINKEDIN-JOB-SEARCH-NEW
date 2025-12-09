@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>LinkedScout</title>
+  <style>
+    body { font-family: Arial, sans-serif; width: 360px; padding: 12px; }
+    input, button, select { font-size: 14px; padding: 8px; margin: 6px 0; width: 100%; box-sizing: border-box;}
+    #results { max-height: 300px; overflow:auto; margin-top:8px; }
+    .job { border-bottom:1px solid #eee; padding:8px 0;}
+  </style>
+</head>
+<body>
+  <h3>LinkedScout — Job Finder</h3>
+  <input id="query" placeholder="Job title (e.g. Graphic Designer)" />
+  <select id="datePosted">
+    <option value="">Any date</option>
+    <option value="1">Past 24 hours</option>
+    <option value="3">Past week</option>
+    <option value="30">Past month</option>
+  </select>
+  <button id="search">Search LinkedIn</button>
+  <div id="results"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
